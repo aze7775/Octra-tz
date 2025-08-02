@@ -1,0 +1,2 @@
+# Octra-tz
+Testnet
